@@ -276,6 +276,127 @@
 
     </div>
 
+
+<!-- =================================
+     FILTROS DOS EQUIPAMENTOS
+================================= -->
+
+<div class="filtros-equipamentos">
+
+    <!-- PRIMEIRA LINHA DE FILTROS -->
+    <div class="filtros-principais">
+
+        <!-- BUSCA POR ATIVO -->
+        <div class="campo-filtro campo-busca">
+
+            <label for="buscarAtivo">
+                BUSCAR ATIVO / CÓDIGO IOT
+            </label>
+
+            <div class="input-container">
+                <span class="icone-busca">⌕</span>
+
+                <input
+                    type="text"
+                    id="buscarAtivo"
+                    placeholder="Ex: R-01, KUKA, Solda, Prensa..."
+                >
+            </div>
+
+        </div>
+
+
+        <!-- SETOR DA PLANTA -->
+        <div class="campo-filtro campo-setor">
+
+            <label for="setorPlanta">
+                SETOR DA PLANTA
+            </label>
+
+            <select id="setorPlanta">
+
+                <option value="todos">
+                    Todos os Setores (4)
+                </option>
+
+                <option value="solda">
+                    Solda Ponto
+                </option>
+
+                <option value="prensa">
+                    Prensas Hidráulicas
+                </option>
+
+                <option value="estamparia">
+                    Estamparia
+                </option>
+
+                <option value="montagem">
+                    Montagem
+                </option>
+
+            </select>
+
+        </div>
+
+
+        <!-- LIMPAR FILTROS -->
+        <button
+            type="button"
+            class="btn-limpar-filtros"
+            id="limparFiltros"
+        >
+            <span>▽</span>
+            Limpar Filtros
+        </button>
+
+    </div>
+
+
+    <!-- SEGUNDA LINHA: ESTADO -->
+    <div class="filtros-status">
+
+        <span class="titulo-status">ESTADO:</span>
+
+        <button
+            type="button"
+            class="filtro-status selecionado"
+            data-status="todos"
+        >
+            Todos
+        </button>
+
+        <button
+            type="button"
+            class="filtro-status"
+            data-status="ok"
+        >
+            <span class="status-ponto ponto-verde"></span>
+            OK (Normal)
+        </button>
+
+        <button
+            type="button"
+            class="filtro-status"
+            data-status="atencao"
+        >
+            <span class="status-ponto ponto-amarelo"></span>
+            Atenção
+        </button>
+
+        <button
+            type="button"
+            class="filtro-status"
+            data-status="critico"
+        >
+            <span class="status-ponto ponto-vermelho"></span>
+            Falha Crítica
+        </button>
+
+    </div>
+
+</div>
+
 </section>
 
     <!-- TELA 2: DETALHES DO ROBÔ -->
