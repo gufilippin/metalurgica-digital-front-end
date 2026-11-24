@@ -1,0 +1,429 @@
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f7fb;
+    color: #263447;
+}
+
+
+/* =================================
+   HEADER PRINCIPAL
+================================= */
+
+.header {
+    width: 100%;
+    background-color: #202a3a;
+    color: #e8edf5;
+    padding: 0 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =================================
+   PARTE SUPERIOR
+================================= */
+
+.header-top {
+    display: grid;
+    grid-template-columns: 1fr auto auto auto;
+    align-items: center;
+    gap: 25px;
+
+    min-height: 100px;
+    padding: 12px 0;
+}
+
+
+/* IDENTIDADE DO SISTEMA */
+
+.identidade-sistema {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    min-width: 0;
+}
+
+.identidade-sistema img {
+    flex: 0 0 48px;
+}
+
+.informacoes-sistema {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 7px;
+}
+
+.icon-robo {
+    width: 48px;
+    height: 48px;
+
+    min-width: 48px;
+    max-width: 48px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+
+    padding: 9px;
+    background-color: #3159e8;
+    border-radius: 12px;
+}
+
+.titulo-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.titulo-status h1 {
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    color: #f5f7fc;
+}
+
+.versao {
+    font-size: 10px;
+    color: #3568bb;
+    font-weight: 600;
+}
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    color: #37d49b;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.status-ponto {
+    width: 6px;
+    height: 6px;
+    background-color: #37d49b;
+    border-radius: 50%;
+}
+
+.informacoes-sistema p {
+    color: #aab6c8;
+    font-size: 10px;
+}
+
+
+/* =================================
+   MODOS DE OPERAÇÃO
+================================= */
+
+.modos-operacao {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.modos-operacao button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.modos-operacao button img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+.modo-tecnico {
+    background-color: #f6b85c;
+    color: #59401d;
+}
+
+.modo-tecnico:hover {
+    background-color: #ffc875;
+}
+
+.modo-engenheiro {
+    background-color: #1f2b3c;
+    color: #d5deeb;
+}
+
+.modo-engenheiro:hover {
+    background-color: #303d50;
+}
+
+
+/* =================================
+   INFORMAÇÕES DO TURNO
+================================= */
+
+.informacoes-turno {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+    color: #b6c2d3;
+    font-size: 11px;
+}
+
+.informacoes-turno img {
+    width: 15px;
+    height: 15px;
+    object-fit: contain;
+}
+
+.separador {
+    color: #7f8da2;
+}
+
+
+/* =================================
+   NAVEGAÇÃO
+================================= */
+
+/* NAVEGAÇÃO */
+
+.navegacao {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 68px;
+    overflow-x: auto;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    height: 68px;
+    padding: 0 14px;
+
+    background: transparent;
+    color: #b8c4d5;
+
+    border: none;
+    border-radius: 10px 10px 0 0;
+
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+}
+
+
+/* BOTÃO SELECIONADO */
+
+.nav-item.ativo {
+    background-color: #315be8;
+    color: #ffffff;
+}
+
+/* BOTÕES NÃO SELECIONADOS */
+
+.nav-item:not(.ativo) {
+    background-color: transparent;
+    color: #b8c4d5;
+}
+
+.nav-item:not(.ativo):hover {
+    background-color: #303e53;
+    color: #ffffff;
+}
+
+/* TELAS */
+
+.tela {
+    width: 100%;
+    animation: aparecer 0.2s ease;
+}
+
+.tela[hidden] {
+    display: none;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =================================
+   CORREÇÃO DOS ÍCONES DA NAVEGAÇÃO
+================================= */
+
+.navegacao .nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    height: 58px;
+    min-height: 58px;
+
+    padding: 0 14px;
+    flex-shrink: 0;
+}
+
+/* TAMANHO FIXO DOS ÍCONES */
+.navegacao .nav-item > img {
+    display: block !important;
+
+    width: 20px !important;
+    height: 20px !important;
+
+    min-width: 20px !important;
+    min-height: 20px !important;
+
+    max-width: 20px !important;
+    max-height: 20px !important;
+
+    object-fit: contain !important;
+    flex: 0 0 20px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* TEXTO DOS BOTÕES */
+.navegacao .nav-item span {
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+/* =================================
+   NOTIFICAÇÕES
+================================= */
+
+.notificacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 17px;
+    height: 17px;
+    padding: 0 5px;
+    border-radius: 50%;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.notificacao.alerta {
+    background-color: #ed9c84;
+    color: #ffffff;
+}
+
+.notificacao.azul {
+    background-color: #5579ef;
+    color: #ffffff;
+}
+
+
+/* =================================
+   CONTEÚDO PRINCIPAL
+================================= */
+
+.conteudo-principal {
+    min-height: calc(100vh - 160px);
+    padding: 25px;
+}
+
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 1050px) {
+
+    .header-top {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .identidade-sistema {
+        flex: 1;
+    }
+
+    .modos-operacao {
+        order: 3;
+        width: 100%;
+    }
+
+    .informacoes-turno {
+        margin-left: auto;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px 12px 0;
+    }
+
+    .header-top {
+        align-items: flex-start;
+    }
+
+    .identidade-sistema {
+        min-width: 0;
+    }
+
+    .titulo-status h1 {
+        font-size: 12px;
+    }
+
+    .informacoes-sistema p {
+        font-size: 9px;
+    }
+
+    .informacoes-turno {
+        width: 100%;
+        margin-left: 55px;
+    }
+
+    .modos-operacao {
+        flex-wrap: wrap;
+    }
+
+    .modos-operacao button {
+        padding: 10px;
+        font-size: 10px;
+    }
+
+    .nav-item {
+        font-size: 11px;
+        padding: 12px 10px;
+    }
+
+    .conteudo-principal {
+        padding: 15px 10px;
+    }
+
+}
+
