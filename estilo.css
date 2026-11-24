@@ -829,6 +829,282 @@ body {
 
 }
 
+
+/* ==========================================
+   FILTROS DOS EQUIPAMENTOS
+========================================== */
+
+.filtros-equipamentos {
+    width: 100%;
+    padding: 20px 10px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    background-color: #ffffff;
+    border: 1px solid #e5ebf0;
+    border-radius: 13px;
+}
+
+
+/* ==========================================
+   PRIMEIRA LINHA
+========================================== */
+
+.filtros-principais {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 0.8fr;
+    align-items: end;
+    gap: 16px;
+    width: 100%;
+}
+
+
+/* CAMPOS */
+
+.campo-filtro {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    min-width: 0;
+}
+
+.campo-filtro label {
+    color: #82909e;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+
+/* INPUT DE BUSCA */
+
+.input-container {
+    position: relative;
+    width: 100%;
+}
+
+.input-container input {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 15px 0 42px;
+
+    border: 1.5px solid #dce4eb;
+    border-radius: 11px;
+
+    background-color: #ffffff;
+
+    color: #35465b;
+    font-size: 14px;
+
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-container input::placeholder {
+    color: #a0acb8;
+}
+
+.input-container input:focus {
+    border-color: #5276e9;
+    box-shadow: 0 0 0 3px rgba(82, 118, 233, 0.10);
+}
+
+.icone-busca {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #8193a4;
+    font-size: 24px;
+    pointer-events: none;
+}
+
+
+/* SELETOR DE SETOR */
+
+.campo-setor select {
+    width: 100%;
+    height: 58px;
+
+    padding: 0 15px;
+
+    border: 1.5px solid #dce4eb;
+    border-radius: 11px;
+
+    background-color: #ffffff;
+
+    color: #52677e;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    outline: none;
+}
+
+.campo-setor select:focus {
+    border-color: #5276e9;
+}
+
+
+/* BOTÃO LIMPAR FILTROS */
+
+.btn-limpar-filtros {
+    height: 58px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    border: 1.5px solid #dce4eb;
+    border-radius: 11px;
+
+    background-color: #ffffff;
+
+    color: #52677e;
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-limpar-filtros:hover {
+    background-color: #f2f5fa;
+    border-color: #aebdce;
+}
+
+.btn-limpar-filtros span {
+    font-size: 19px;
+}
+
+
+/* ==========================================
+   FILTROS DE ESTADO
+========================================== */
+
+.filtros-status {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.titulo-status {
+    margin-right: 5px;
+
+    color: #8795a3;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+
+/* BOTÕES DE ESTADO */
+
+.filtro-status {
+    min-height: 49px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 0 17px;
+
+    border: 1.5px solid #e1e8ee;
+    border-radius: 11px;
+
+    background-color: #ffffff;
+
+    color: #75869a;
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.filtro-status:hover {
+    background-color: #f3f6fa;
+}
+
+
+/* ESTADO SELECIONADO */
+
+.filtro-status.selecionado {
+    background-color: #344d68;
+    border-color: #344d68;
+    color: #ffffff;
+}
+
+
+/* PONTOS COLORIDOS */
+
+.status-ponto {
+    width: 10px;
+    height: 10px;
+
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.ponto-verde {
+    background-color: #45b99a;
+}
+
+.ponto-amarelo {
+    background-color: #e4a15b;
+}
+
+.ponto-vermelho {
+    background-color: #df6269;
+}
+
+@media (max-width: 900px) {
+
+    .filtros-principais {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .btn-limpar-filtros {
+        grid-column: span 2;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .filtros-equipamentos {
+        padding: 15px;
+    }
+
+    .filtros-principais {
+        grid-template-columns: 1fr;
+    }
+
+    .btn-limpar-filtros {
+        grid-column: auto;
+    }
+
+    .filtros-status {
+        gap: 8px;
+    }
+
+    .filtro-status {
+        min-height: 42px;
+        padding: 0 12px;
+        font-size: 11px;
+    }
+
+}
+
+
 @media (max-width: 1050px) {
 
     .header-top {
