@@ -21,7 +21,7 @@
             <!-- IDENTIFICAÇÃO DO SISTEMA -->
             <div class="identidade-sistema">
 
-                <img src="icon-robo.png"
+                <img src="img/icon-robo.png"
                      alt="Ícone de robô"
                      class="icon-robo">
 
@@ -46,12 +46,12 @@
             <div class="modos-operacao">
 
                 <button class="modo-tecnico">
-                    <img src="icon-modo-tecnico.png" alt="">
+                    <img src="img/icon-modo-tecnico.png" alt="">
                     Modo Técnico (Tablet)
                 </button>
 
                 <button class="modo-engenheiro">
-                    <img src="icon-modo-engenheiro.png" alt="">
+                    <img src="img/icon-modo-engenheiro.png" alt="">
                     Modo Engenheiro (Gestão)
                 </button>
 
@@ -60,7 +60,7 @@
             <!-- INFORMAÇÕES DO TURNO -->
             <div class="informacoes-turno">
 
-                <img src="icon-turno.png" alt="">
+                <img src="img/icon-turno.png" alt="">
 
                 <span>Turno 02</span>
                 <span class="separador">•</span>
@@ -75,24 +75,24 @@
 <nav class="navegacao">
 
     <button class="nav-item ativo" data-tela="monitoramento">
-        <img src="icon-bt1.png" alt="">
+        <img src="img/icon-bt1.png" alt="">
         <span>1. Monitoramento & Alertas</span>
         <span class="notificacao alerta">4</span>
     </button>
 
     <button class="nav-item" data-tela="detalhes">
-        <img src="icon-bt2.png" alt="">
+        <img src="img/icon-bt2.png" alt="">
         <span>2. Detalhe do Robô / Ativo</span>
     </button>
 
     <button class="nav-item" data-tela="ordens">
-        <img src="icon-bt3.png" alt="">
+        <img src="img/icon-bt3.png" alt="">
         <span>3. Ordem de Serviço (OS)</span>
         <span class="notificacao azul">1</span>
     </button>
 
     <button class="nav-item" data-tela="comunicados">
-        <img src="icon-bt4.png" alt="">
+        <img src="img/icon-bt4.png" alt="">
         <span>4. Comunicados & Decisões</span>
     </button>
 
@@ -106,15 +106,177 @@
     <!-- TELA 1: MONITORAMENTO -->
     <section id="monitoramento" class="tela ativa">
 
+<section id="monitoramento" class="tela ativa">
+
+    <!-- BANNER DO MODO TÉCNICO -->
+    <div class="banner-tecnico">
+
+        <div class="banner-icone">
+            <span>🔧</span>
+        </div>
+
+        <div class="banner-texto">
+            <h3>Visão: Técnico de Manutenção (Tablet Chão de Fábrica)</h3>
+            <p>
+                Controles ampliados para toque (touch-friendly),
+                alertas críticos em destaque e acesso direto à Ordem de Serviço.
+            </p>
+        </div>
+
+        <div class="dados-restritos">
+            <span>♙</span>
+            Dados Restritos da Planta
+        </div>
+
+    </div>
+
+
+    <!-- TÍTULO DO MONITORAMENTO -->
+    <div class="titulo-monitoramento">
+
         <h2>Monitoramento da Linha de Produção</h2>
 
-        <p>
-            Acompanhe os indicadores, alertas e equipamentos
-            da planta industrial em tempo real.
-        </p>
+        <span>
+            Telemetria atualizada via sensores IoT (Simulação Client-Side)
+        </span>
 
-    </section>
+    </div>
 
+
+    <!-- ALERTA CRÍTICO -->
+    <div class="alerta-critico">
+
+        <div class="alerta-icone">
+            !
+        </div>
+
+        <div class="alerta-informacoes">
+
+            <div class="alerta-etiquetas">
+                <span class="etiqueta-critica">
+                    AÇÃO IMEDIATA NECESSÁRIA
+                </span>
+
+                <span class="quantidade-falhas">
+                    2 equipamento(s) em falha crítica
+                </span>
+            </div>
+
+            <h3>
+                Robô Solda Ponto KUKA KR-210 (R-01) — Solda Ponto
+            </h3>
+
+            <p>
+                Sobreaquecimento crítico no transformador de solda (94°C).
+                Bloqueio automático acionado.
+            </p>
+
+        </div>
+
+
+        <div class="alerta-acoes">
+
+            <button class="btn-inspecionar">
+                <span>⌕</span>
+                Inspecionar Robô
+            </button>
+
+            <button class="btn-os-urgente">
+                <span>🔧</span>
+                Abrir OS Urgente
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- CARDS DE INDICADORES -->
+    <div class="indicadores-grid">
+
+
+        <!-- OEE GLOBAL -->
+        <div class="indicador-card indicador-oee">
+
+            <div class="indicador-topo">
+                <span>OEE GLOBAL DA PLANTA</span>
+                <div class="indicador-icone azul">⌁</div>
+            </div>
+
+            <div class="indicador-valor">
+                <strong>78.4%</strong>
+                <span class="indicador-meta">Meta: 85%</span>
+            </div>
+
+            <p>
+                Eficiência Global dos Equipamentos na Planta
+            </p>
+
+        </div>
+
+
+        <!-- ATIVOS EM OPERAÇÃO -->
+        <div class="indicador-card indicador-ativos">
+
+            <div class="indicador-topo">
+                <span>ATIVOS EM OPERAÇÃO (OK)</span>
+                <div class="indicador-icone verde">✓</div>
+            </div>
+
+            <div class="indicador-valor">
+                <strong>2</strong>
+                <span class="valor-descricao">de 4 ativos</span>
+            </div>
+
+            <p>
+                Parâmetros normais de corrente e vibração
+            </p>
+
+        </div>
+
+
+        <!-- ALERTAS PREDITIVOS -->
+        <div class="indicador-card indicador-alertas">
+
+            <div class="indicador-topo">
+                <span>ALERTA PREDITIVO (ATENÇÃO)</span>
+                <div class="indicador-icone amarelo">⚠</div>
+            </div>
+
+            <div class="indicador-valor">
+                <strong>2</strong>
+                <span class="indicador-status atencao">Monitorar</span>
+            </div>
+
+            <p>
+                Desvio de temperatura ou ciclo próximo à revisão
+            </p>
+
+        </div>
+
+
+        <!-- PARADAS E FALHAS -->
+        <div class="indicador-card indicador-falhas">
+
+            <div class="indicador-topo">
+                <span>PARADA / FALHA CRÍTICA</span>
+                <div class="indicador-icone vermelho">⊗</div>
+            </div>
+
+            <div class="indicador-valor">
+                <strong>2</strong>
+                <span class="indicador-status critico">Crítico</span>
+            </div>
+
+            <p>
+                Equipamentos bloqueados aguardando OS
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
 
     <!-- TELA 2: DETALHES DO ROBÔ -->
     <section id="detalhes" class="tela" hidden>
