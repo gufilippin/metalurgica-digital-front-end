@@ -1,31 +1,162 @@
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Metalúrgica Digital | IHM V2.4</title>
+
+    <link rel="stylesheet" href="estilo.css">
+    
 </head>
+
 <body>
-    <div class="header">
-        <div class="titulos-iniciais">
-            <img src="icon-robo.png" alt="Icone de um robô" id="icon-robo">
-            <h1>metalurgíca digital</h1>
-            <h2>IHM V2.4</h2>
-            <h3 id="status">• IoT Online</h3>
-            <p>Planta Industrial • Células Robotizadas & Estamparia</p>
-            <button id="modo-tecnico"> <img src="icon-modo-tecnico.png" alt="Modo Técnico"> Modo Técnico (Tablet)</button>
-            <button id="Modo-engenheiro"> <img src="icon-modo-engenheiro.png" alt="Modo Engenheiro"> Modo Engenheiro (Gestão)</button>
-            <span id="turno"> <img src="icon-turno.png" alt="Turno"> Turno 02 • 19:50</span>
+
+    <!-- HEADER PRINCIPAL -->
+    <header class="header">
+
+        <!-- PARTE SUPERIOR -->
+        <div class="header-top">
+
+            <!-- IDENTIFICAÇÃO DO SISTEMA -->
+            <div class="identidade-sistema">
+
+                <img src="icon-robo.png"
+                     alt="Ícone de robô"
+                     class="icon-robo">
+
+                <div class="informacoes-sistema">
+
+                    <div class="titulo-status">
+                        <h1>METALÚRGICA DIGITAL</h1>
+                        <span class="versao">IHM V2.4</span>
+                        <span class="status">
+                            <span class="status-ponto"></span>
+                            IoT Online
+                        </span>
+                    </div>
+
+                    <p>Planta Industrial • Células Robotizadas & Estamparia</p>
+
+                </div>
+
+            </div>
+
+            <!-- MODOS DE OPERAÇÃO -->
+            <div class="modos-operacao">
+
+                <button class="modo-tecnico">
+                    <img src="icon-modo-tecnico.png" alt="">
+                    Modo Técnico (Tablet)
+                </button>
+
+                <button class="modo-engenheiro">
+                    <img src="icon-modo-engenheiro.png" alt="">
+                    Modo Engenheiro (Gestão)
+                </button>
+
+            </div>
+
+            <!-- INFORMAÇÕES DO TURNO -->
+            <div class="informacoes-turno">
+
+                <img src="icon-turno.png" alt="">
+
+                <span>Turno 02</span>
+                <span class="separador">•</span>
+                <span id="horario">20:35</span>
+
+            </div>
+
         </div>
 
-        <nav class="botoes-header">
-            <button href="#"><img src="icon-bt1.png" alt="Botão 1">1. Monitoramento & Alertas</button>
-            <button href="#"><img src="icon-bt2.png" alt="Botão 2">2. Detalhe do Robô / Ativo</button>
-            <button href="#"><img src="icon-bt3.png" alt="Botão 3">3. Ordem de Serviço (OS)</button>
-            <button href="#"><img src="icon-bt4.png" alt="Botão 4">4. Comunicados & Decisões</button>
-        </nav>
-            
-    </div>
-    
+
+        <!-- NAVEGAÇÃO -->
+<nav class="navegacao">
+
+    <button class="nav-item ativo" data-tela="monitoramento">
+        <img src="icon-bt1.png" alt="">
+        <span>1. Monitoramento & Alertas</span>
+        <span class="notificacao alerta">4</span>
+    </button>
+
+    <button class="nav-item" data-tela="detalhes">
+        <img src="icon-bt2.png" alt="">
+        <span>2. Detalhe do Robô / Ativo</span>
+    </button>
+
+    <button class="nav-item" data-tela="ordens">
+        <img src="icon-bt3.png" alt="">
+        <span>3. Ordem de Serviço (OS)</span>
+        <span class="notificacao azul">1</span>
+    </button>
+
+    <button class="nav-item" data-tela="comunicados">
+        <img src="icon-bt4.png" alt="">
+        <span>4. Comunicados & Decisões</span>
+    </button>
+
+</nav>
+
+    </header>
+
+
+<main class="conteudo-principal">
+
+    <!-- TELA 1: MONITORAMENTO -->
+    <section id="monitoramento" class="tela ativa">
+
+        <h2>Monitoramento da Linha de Produção</h2>
+
+        <p>
+            Acompanhe os indicadores, alertas e equipamentos
+            da planta industrial em tempo real.
+        </p>
+
+    </section>
+
+
+    <!-- TELA 2: DETALHES DO ROBÔ -->
+    <section id="detalhes" class="tela" hidden>
+
+        <h2>Detalhe do Robô / Ativo</h2>
+
+        <p>
+            Visualização detalhada dos robôs e equipamentos
+            em operação na planta.
+        </p>
+
+    </section>
+
+
+    <!-- TELA 3: ORDENS DE SERVIÇO -->
+    <section id="ordens" class="tela" hidden>
+
+        <h2>Ordens de Serviço</h2>
+
+        <p>
+            Gerenciamento e acompanhamento das ordens
+            de serviço dos equipamentos.
+        </p>
+
+    </section>
+
+
+    <!-- TELA 4: COMUNICADOS -->
+    <section id="comunicados" class="tela" hidden>
+
+        <h2>Comunicados & Decisões</h2>
+
+        <p>
+            Consulte comunicados, decisões e informações
+            importantes da gestão industrial.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
 </body>
 </html>
