@@ -354,9 +354,480 @@ body {
 }
 
 
-/* =================================
+
+/* ==========================================
+   TELA DE MONITORAMENTO
+========================================== */
+
+#monitoramento {
+    width: 100%;
+    padding: 22px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+
+/* ==========================================
+   BANNER DO MODO TÉCNICO
+========================================== */
+
+.banner-tecnico {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+
+    width: 100%;
+    min-height: 75px;
+
+    padding: 13px 18px;
+
+    background-color: #eaf5f3;
+    border: 1px solid #d4eae5;
+    border-radius: 13px;
+}
+
+.banner-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 45px;
+    height: 45px;
+    min-width: 45px;
+
+    background-color: #e6efbd;
+    border-radius: 10px;
+
+    font-size: 20px;
+}
+
+.banner-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+}
+
+.banner-texto h3 {
+    font-size: 14px;
+    color: #344b5b;
+    font-weight: 700;
+}
+
+.banner-texto p {
+    font-size: 11px;
+    color: #71858d;
+    line-height: 1.5;
+}
+
+.dados-restritos {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 8px 12px;
+
+    background-color: #dcefeb;
+    border-radius: 7px;
+
+    color: #56877d;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   TÍTULO DO MONITORAMENTO
+========================================== */
+
+.titulo-monitoramento {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.titulo-monitoramento h2 {
+    font-size: 19px;
+    color: #354457;
+    font-weight: 700;
+}
+
+.titulo-monitoramento span {
+    color: #82909e;
+    font-size: 11px;
+    text-align: right;
+}
+
+
+/* ==========================================
+   ALERTA CRÍTICO
+========================================== */
+
+.alerta-critico {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    width: 100%;
+    min-height: 105px;
+
+    padding: 15px 16px;
+
+    background-color: #fffafa;
+    border: 2px solid #e6b9b9;
+    border-radius: 15px;
+}
+
+
+/* ÍCONE DO ALERTA */
+
+.alerta-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 46px;
+    height: 46px;
+    min-width: 46px;
+
+    background-color: #e65b61;
+    color: white;
+
+    border-radius: 11px;
+
+    font-size: 25px;
+    font-weight: 700;
+}
+
+
+/* INFORMAÇÕES */
+
+.alerta-informacoes {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    flex: 1;
+    min-width: 0;
+}
+
+.alerta-etiquetas {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.etiqueta-critica {
+    background-color: #e9a1a1;
+    color: #ffffff;
+
+    padding: 4px 9px;
+    border-radius: 5px;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.quantidade-falhas {
+    font-size: 10px;
+    color: #ad7777;
+    font-weight: 600;
+}
+
+.alerta-informacoes h3 {
+    font-size: 13px;
+    color: #73585b;
+    font-weight: 700;
+}
+
+.alerta-informacoes p {
+    font-size: 11px;
+    color: #a17d7e;
+    line-height: 1.4;
+}
+
+
+/* ==========================================
+   BOTÕES DO ALERTA
+========================================== */
+
+.alerta-acoes {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.alerta-acoes button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    min-height: 52px;
+    padding: 0 16px;
+
+    border-radius: 10px;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    white-space: nowrap;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-inspecionar {
+    background-color: #fffafa;
+    color: #a36c71;
+    border: 2px solid #d9a8ac;
+}
+
+.btn-inspecionar:hover {
+    background-color: #f9eeee;
+}
+
+.btn-os-urgente {
+    background-color: #df5559;
+    color: #ffffff;
+    border: 2px solid #df5559;
+}
+
+.btn-os-urgente:hover {
+    background-color: #c94449;
+}
+
+
+/* ==========================================
+   GRID DE INDICADORES
+========================================== */
+
+.indicadores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+
+    width: 100%;
+}
+
+
+/* ==========================================
+   CARDS INDIVIDUAIS
+========================================== */
+
+.indicador-card {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+
+    min-width: 0;
+    min-height: 155px;
+
+    padding: 17px 16px;
+
+    background-color: #ffffff;
+    border: 1px solid #e5ebf0;
+    border-radius: 13px;
+
+    box-shadow: 0 2px 8px rgba(30, 50, 70, 0.04);
+}
+
+
+/* CABEÇALHO DOS CARDS */
+
+.indicador-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.indicador-topo > span {
+    color: #83909d;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+
+/* ÍCONES DOS CARDS */
+
+.indicador-icone {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+    min-width: 30px;
+
+    border-radius: 8px;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.indicador-icone.azul {
+    color: #4674e9;
+    background-color: #edf1ff;
+}
+
+.indicador-icone.verde {
+    color: #38a98a;
+    background-color: #e5f5ef;
+}
+
+.indicador-icone.amarelo {
+    color: #c69b4c;
+    background-color: #fff5df;
+}
+
+.indicador-icone.vermelho {
+    color: #d96b79;
+    background-color: #fcebed;
+}
+
+
+/* VALORES DOS INDICADORES */
+
+.indicador-valor {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+
+.indicador-valor strong {
+    font-size: 28px;
+    line-height: 1;
+    color: #35465b;
+    font-weight: 700;
+}
+
+.indicador-oee .indicador-valor strong {
+    color: #536b91;
+}
+
+.indicador-ativos .indicador-valor strong {
+    color: #48a58b;
+}
+
+.indicador-alertas .indicador-valor strong,
+.indicador-falhas .indicador-valor strong {
+    color: #c56e75;
+}
+
+
+/* ETIQUETAS DOS VALORES */
+
+.indicador-meta,
+.indicador-status {
+    display: inline-flex;
+    align-items: center;
+
+    padding: 4px 7px;
+    border-radius: 5px;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+.indicador-meta {
+    color: #399d80;
+    background-color: #e2f4ed;
+}
+
+.valor-descricao {
+    font-size: 11px;
+    color: #7d8b99;
+}
+
+.indicador-status.atencao {
+    color: #ae9149;
+    background-color: #fff2cf;
+}
+
+.indicador-status.critico {
+    color: #c66d75;
+    background-color: #fbe8e9;
+}
+
+
+/* DESCRIÇÃO DOS CARDS */
+
+.indicador-card p {
+    font-size: 10px;
+    color: #8a98a6;
+    line-height: 1.5;
+}
+
+
+/* ==========================================
    RESPONSIVIDADE
-================================= */
+========================================== */
+
+@media (max-width: 1100px) {
+
+    .indicadores-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .alerta-critico {
+        flex-wrap: wrap;
+    }
+
+    .alerta-acoes {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    #monitoramento {
+        padding: 15px;
+        gap: 17px;
+    }
+
+    .banner-tecnico {
+        flex-wrap: wrap;
+    }
+
+    .dados-restritos {
+        margin-left: 58px;
+    }
+
+    .titulo-monitoramento {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .titulo-monitoramento span {
+        text-align: left;
+    }
+
+    .indicadores-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .alerta-critico {
+        align-items: flex-start;
+    }
+
+    .alerta-acoes {
+        flex-direction: column;
+    }
+
+    .alerta-acoes button {
+        width: 100%;
+    }
+
+}
 
 @media (max-width: 1050px) {
 
