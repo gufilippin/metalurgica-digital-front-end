@@ -72,16 +72,6 @@ Metalurgica-Digital/
 
 A pasta `img/` deve conter os arquivos de imagem referenciados no HTML. Mantenha os nomes e caminhos utilizados no código para que os ícones sejam carregados corretamente.
 
-## Como executar
-
-A aplicação funciona diretamente no navegador, sem instalação de dependências e sem servidor back-end.
-
-1. Baixe ou clone o repositório.
-2. Mantenha `index.html`, `estilo.css`, `script.js` e a pasta `img/` na estrutura indicada.
-3. Abra o arquivo `index.html` em um navegador atualizado.
-
-**Sugestão:** no Visual Studio Code, também é possível abrir a pasta do projeto e executar o `index.html` com a extensão Live Server.
-
 ## Dados e armazenamento
 
 Os equipamentos e suas informações iniciais são definidos em estruturas de dados no arquivo `script.js`. As leituras exibidas são demonstrativas: esta versão não recebe dados de sensores físicos nem se conecta a uma infraestrutura IoT real.
