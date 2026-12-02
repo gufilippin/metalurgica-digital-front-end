@@ -358,7 +358,7 @@ function atualizarIndicadores() {
     porId("notifAlertas").textContent = atencao + falha;
     porId("notifAlertas").hidden = (atencao + falha) === 0;
 
-    porId("indOee").style.color = oee >= META_OEE ? "" : "#b86a12";
+    porId("indOee").classList.toggle("abaixo-meta", oee < META_OEE);
 }
 
 function atualizarAlertaCritico() {
